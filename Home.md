@@ -2,9 +2,19 @@
 Aan het begin van de analyse zijn we gestart met het onderzoeken van de huidige componenten die zich op de website bevinden. Ik heb op elke pagine gekeken wat componenten waren of nog componenten konden worden.
 
 ## Ontwerpen
+### Morphological chart
+Ik heb een Morphological chart gemaakt. Met mijn Morphological chart kan ik verschillende variaties van mijn component samenstellen.
+
+### Schetsen
+Tijdens het schetsen kan ik mijn Morphological chart gebruiken. Door te kijken naar mogelijke veriaties heb ik een paar schetsen gemaakt.
+
+###Breakdownschets
+Na het schetsen heb ik uiteindelijk een breakdownschets gemaakt van mijn component. Hiermee heb ik alvast wat code in kaart gebracht en kan dit gebruiken tijdens de bouwfase.
 
 
 ## Bouwen
+In de bouwfase heb ik een component gebouwt met Svelte. 
+
 ### HTML
 Een lijst van de vier principes. Elk principe heeft een link, titel, tekst en voortgangsbalk.
 ```html
