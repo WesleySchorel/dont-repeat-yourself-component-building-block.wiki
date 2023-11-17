@@ -21,9 +21,9 @@ Na het schetsen heb ik uiteindelijk een breakdownschets gemaakt van mijn compone
 
 
 ## Bouwen
-In de bouwfase heb ik een component gebouwt met Svelte. 
 
 ### Component
+In de bouwfase heb ik een component gebouwt met Svelte. Ik heb het component opgehaald naar de homepage door de code hieronder.
 ```js
 <script>
 import Toolboard from '../lib/components/toolboard.svelte';
