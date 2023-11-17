@@ -76,3 +76,7 @@ export async function load() {
   return await hygraph.request(query);
 }
 ```
+
+## Testen
+![image](https://github.com/WesleySchorel/dont-repeat-yourself-component-building-block/assets/112857487/fafaff7b-1855-4a6c-878a-7649fe686cea)
+
