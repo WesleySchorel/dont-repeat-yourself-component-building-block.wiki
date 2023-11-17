@@ -14,7 +14,7 @@ Tijdens het schetsen kan ik mijn Morphological chart gebruiken. Door te kijken n
 ![image](https://github.com/WesleySchorel/dont-repeat-yourself-component-building-block/assets/112857487/ee928210-c076-4415-9fc0-c9350a314be5)
 
 
-###Breakdownschets
+### Breakdownschets
 Na het schetsen heb ik uiteindelijk een breakdownschets gemaakt van mijn component. Hiermee heb ik alvast wat code in kaart gebracht en kan dit gebruiken tijdens de bouwfase.
 
 ![image](https://github.com/WesleySchorel/dont-repeat-yourself-component-building-block/assets/112857487/0d7dbfcc-ef51-433f-908e-1217b8842dd4)
