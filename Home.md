@@ -23,6 +23,13 @@ Na het schetsen heb ik uiteindelijk een breakdownschets gemaakt van mijn compone
 ## Bouwen
 In de bouwfase heb ik een component gebouwt met Svelte. 
 
+### Component
+```js
+<script>
+import Toolboard from '../lib/components/toolboard.svelte';
+</script>
+```
+
 ### HTML
 Een lijst van de vier principes. Elk principe heeft een link, titel, tekst en voortgangsbalk.
 ```html
