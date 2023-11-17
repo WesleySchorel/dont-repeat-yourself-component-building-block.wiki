@@ -5,11 +5,19 @@ Aan het begin van de analyse zijn we gestart met het onderzoeken van de huidige 
 ### Morphological chart
 Ik heb een Morphological chart gemaakt. Met mijn Morphological chart kan ik verschillende variaties van mijn component samenstellen.
 
+![image](https://github.com/WesleySchorel/dont-repeat-yourself-component-building-block/assets/112857487/13bd71b3-6cd8-4ec3-b73c-b305e02b35ce)
+
+
 ### Schetsen
 Tijdens het schetsen kan ik mijn Morphological chart gebruiken. Door te kijken naar mogelijke veriaties heb ik een paar schetsen gemaakt.
 
+![image](https://github.com/WesleySchorel/dont-repeat-yourself-component-building-block/assets/112857487/ee928210-c076-4415-9fc0-c9350a314be5)
+
+
 ###Breakdownschets
 Na het schetsen heb ik uiteindelijk een breakdownschets gemaakt van mijn component. Hiermee heb ik alvast wat code in kaart gebracht en kan dit gebruiken tijdens de bouwfase.
+
+![image](https://github.com/WesleySchorel/dont-repeat-yourself-component-building-block/assets/112857487/0d7dbfcc-ef51-433f-908e-1217b8842dd4)
 
 
 ## Bouwen
