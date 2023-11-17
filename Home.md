@@ -85,5 +85,8 @@ export async function load() {
 ```
 
 ## Testen
+Ik heb samen met Anouk een gebruikerstest gedaan. Je kan moeiteloos door de website heen tabben. De screenreader heeft nog wat moeite met door de website heen gaan.
+
+Ik heb ook een test gedaan met lighthouse. De performance en toegankelijkheid gaven hoge scores. Hieronder zie je de bevindingen van de test.
 ![image](https://github.com/WesleySchorel/dont-repeat-yourself-component-building-block/assets/112857487/fafaff7b-1855-4a6c-878a-7649fe686cea)
 
